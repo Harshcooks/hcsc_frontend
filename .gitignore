@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+data/outputs/*.xlsx
+data/outputs/*.csv
